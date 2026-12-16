@@ -2,6 +2,8 @@
 
 HUB Academy là thư viện tri thức ứng dụng bằng tiếng Việt dành cho người trưởng thành. Mục tiêu lâu dài là hiểu sâu và vận dụng tốt trong đời sống, xã hội, doanh nghiệp và nghề nghiệp. Sau TASK 01, ưu tiên nghiên cứu và biên soạn. Không sửa code nếu hệ thống hiện có đáp ứng yêu cầu.
 
+Trước tác vụ nội dung, tra [kiến trúc tri thức](kien-truc/README.md) rồi đọc `kien-truc/<slug-lĩnh-vực>.md` tương ứng để chọn chuyên đề, thứ tự, nguồn và ranh giới với các lĩnh vực khác. Chỉ mở thêm phần giao thoa cần dùng.
+
 ## Nghiên cứu và tính xác thực
 
 - Trước khi viết, đọc bài và chuyên đề liên quan trong `content/`. Liên kết hoặc mở rộng hợp lý thay vì nghiên cứu và viết lại nội dung đã có.
