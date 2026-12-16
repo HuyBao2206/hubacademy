@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>$title · HUB Academy</title>
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="reader.js" defer></script>
+</head>
+<body data-page="$slug" data-kind="$kind">
+  <a class="skip" href="#main">Đến nội dung</a>
+  <header><div class="wrap mast">
+    <a class="brand" href="index.html"><img src="mark.svg" alt="">HUB <span>Academy</span></a>
+    <nav id="nav" aria-label="Điều hướng chính">$nav</nav>
+    <div class="actions">
+      <a href="tim-kiem.html" aria-label="Tìm kiếm" title="Tìm kiếm">
+        <svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+      </a>
+      <button id="theme" aria-label="Đổi chế độ sáng tối" title="Đổi chế độ sáng tối">
+        <svg viewBox="0 0 24 24"><path d="M20.6 14A9 9 0 0 1 10 3.4 9 9 0 1 0 20.6 14Z"/></svg>
+      </button>
+      <button id="settings" aria-label="Cài đặt đọc" title="Cài đặt đọc">Aa</button>
+      <button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Trình đơn">
+        <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div></header>
+  <p role="alert" id="warning" hidden></p>
+  <main id="main">$body</main>
+  <footer><div class="wrap"><b>HUB Academy</b><a href="#main">Về đầu trang ↑</a></div></footer>
+  <dialog id="prefs" aria-labelledby="prefs-title">
+    <form method="dialog"><button class="close" aria-label="Đóng">×</button></form>
+    <h2 id="prefs-title">Cài đặt đọc</h2>
+    <label>Giao diện <select id="mode"><option value="light">Sáng</option><option value="dark">Tối</option></select></label>
+    <label>Cỡ chữ bài học <output id="size"></output><input id="font" type="range" min="16" max="26" step="1"></label>
+    <p class="preview">Tri thức bắt đầu từ một câu hỏi.</p>
+    <h3>Dữ liệu học tập</h3>
+    <p>Bài đã lưu, ghi chú và vị trí đọc chỉ nằm trong trình duyệt này. Tệp sao lưu chứa cả ghi chú cá nhân.</p>
+    <button id="backup" class="primary">Tải bản sao</button>
+    <button id="restore">Nhập từ tệp</button>
+    <input type="file" hidden id="file" accept=".json,application/json">
+    <p role="status" id="notice"></p>
+  </dialog>
+  <dialog id="notes" aria-labelledby="notes-title">
+    <form method="dialog"><button class="close" aria-label="Đóng">×</button></form>
+    <h2 id="notes-title">Ghi chú cá nhân</h2>
+    <textarea rows="9" aria-label="Nội dung ghi chú" placeholder="Viết suy nghĩ của bạn…"></textarea>
+    <p role="status" id="note-status"></p>
+  </dialog>
+</body>
+</html>
